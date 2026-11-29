@@ -3,10 +3,10 @@
   "packagesDir": ".lake/packages",
   "packages": [
     {
-      "url": "https://github.com/leanprover-community/mathlib4.git",
+      "url": "https://github.com/leanprover-community/mathlib4",
       "type": "git",
       "subDir": null,
-      "scope": "leanprover-community",
+      "scope": "",
       "rev": "905b95818eb32af7874a58b427f50c1711a5e96c",
       "name": "mathlib",
       "manifestFile": "lake-manifest.json",
@@ -111,7 +111,7 @@
       "configFile": "lakefile.toml"
     }
   ],
-  "name": "riesz_showcase",
+  "name": "spherical_riesz_energy",
   "lakeDir": ".lake",
   "fixedToolchain": true
 }
