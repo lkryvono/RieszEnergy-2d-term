@@ -1,7 +1,7 @@
 import Riesz.Logarithmic.Convergence
 import Riesz.Logarithmic.ReverseComparison
 
-/-! Theorem 1.1 of the manuscript, with the same public definitions and statement. -/
+/-! Theorem 1.3 of the manuscript, with the same public definitions and statement. -/
 
 noncomputable section
 open Filter MeasureTheory
@@ -14,7 +14,7 @@ theorem logarithmic_limit (d : ℕ) (hd : 2 ≤ d) :
     Tendsto (logNormalizedEnergy d) atTop (𝓝 (logStationaryCoefficient d)) :=
   logarithmic_limit_of_cube_comparison d hd (LogCube.log_bStar_le_stationaryCoefficient d hd)
 
-/-- Theorem 1.1. The same real coefficient appears in both forms of
+/-- Theorem 1.3. The same real coefficient appears in both forms of
 the power-law expansion, and at s = 0 it gives the logarithmic expansion. -/
 theorem theorem_1_1 (d : ℕ) (s : ℝ)
     (hd : 2 ≤ d) (hs_lower : -2 < s) (hs_upper : s < (d : ℝ)) :

@@ -1,6 +1,6 @@
-# Second order term of Riesz energy on sphere
+# The next-order term of the Riesz energy on the sphere
 
-This repository gives a Lean 4 proof of Theorem 1.1 of *Second order term of Riesz energy on sphere* by Damien Galant, Javier Gómez-Serrano, Alexander Kaneko, Liudmyla Kryvonos, Lukas Liehr, and Mitchell A. Taylor. The proof covers the power-law and logarithmic kernels.
+This repository gives a Lean 4 proof of Theorem 1.3 of *The next-order term of the Riesz energy on the sphere* by Damien Galant, Javier Gómez-Serrano, Alexander Kaneko, Liudmyla Kryvonos, Lukas Liehr, and Mitchell A. Taylor. The proof covers the power-law and logarithmic kernels.
 
 ## Lean-verified main result
 
@@ -35,7 +35,7 @@ V_s(\mathbb{S}^d)
 \end{aligned}
 ```
 
-**Theorem 1.1.** For every integer *d* ≥ 2 and every real *s* with −2 < *s* < *d*, there exists a finite real coefficient *e*<sub>*s*,*d*</sub>, depending only on *s* and *d*. The following asymptotics hold as *N* tends to infinity.
+**Theorem 1.3.** For every integer *d* ≥ 2 and every real *s* with −2 < *s* < *d*, there exists a finite real coefficient *e*<sub>*s*,*d*</sub>, depending only on *s* and *d*. The following asymptotics hold as *N* tends to infinity.
 
 **Power-law case (*s* ≠ 0).** The optimal energy satisfies
 
@@ -78,7 +78,7 @@ The formal statement and proof are in [`SphericalRiesz.theorem_1_1`](Showcase.le
 
 | File | Purpose |
 | --- | --- |
-| [Showcase.lean](Showcase.lean) | Public statement and proof of Theorem 1.1, with both exponent cases. |
+| [Showcase.lean](Showcase.lean) | Public statement and proof of Theorem 1.3, with both exponent cases. |
 | [Riesz/SphericalEnergy.lean](Riesz/SphericalEnergy.lean) | Definitions of the sphere, kernel, surface measures, and discrete and continuous energies. |
 | [Riesz/PowerLimit.lean](Riesz/PowerLimit.lean) | Power-law expansion and normalized limit in the public energy convention. |
 | [Riesz/Logarithmic/Convergence.lean](Riesz/Logarithmic/Convergence.lean) | Derives logarithmic convergence from the stationary lower bound and the cube comparison proved in [ReverseComparison.lean](Riesz/Logarithmic/ReverseComparison.lean). |

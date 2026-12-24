@@ -35,7 +35,7 @@ theorem logarithmic_expansion_iff (d : ℕ) (e : ℝ) :
     (hpos.mono fun _ hn hz => (hn hz).elim)).trans
       ((tendsto_congr' heq).trans tendsto_sub_nhds_zero_iff)
 
-/-- Theorem 1.1 follows from existence of the normalized limit in the logarithmic case. -/
+/-- Theorem 1.3 follows from existence of the normalized limit in the logarithmic case. -/
 theorem theorem_1_1_of_log_limit (d : ℕ) (s : ℝ)
     (hd : 2 ≤ d) (hs_lower : -2 < s) (hs_upper : s < (d : ℝ))
     (hlog : s = 0 → ∃ e : ℝ, Tendsto (logNormalizedEnergy d) atTop (𝓝 e)) :
