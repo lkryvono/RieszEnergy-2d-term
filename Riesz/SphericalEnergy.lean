@@ -2,7 +2,7 @@ import Mathlib.Analysis.Asymptotics.Defs
 import Mathlib.MeasureTheory.Constructions.HaarToSphere
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 
-/-! # Second-order optimal energy on the sphere (Theorem 1.1)
+/-! # Second-order optimal energy on the sphere (Theorem 1.3)
 
 The sphere carries Euclidean chordal distance. The sum counts both orders
 of each pair. In the theorem, `=o[atTop]` is little-o as the natural number

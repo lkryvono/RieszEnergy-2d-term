@@ -2,7 +2,7 @@ import Riesz.Logarithmic.Reference
 import Riesz.PowerLimit
 import Riesz.Asymptotics.SphericalEnergy
 
-/-! Logarithmic energy on the sphere, with the ordered-pair convention of Theorem 1.1. -/
+/-! Logarithmic energy on the sphere, with the ordered-pair convention of Theorem 1.3. -/
 
 noncomputable section
 

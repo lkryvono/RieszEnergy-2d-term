@@ -34,7 +34,7 @@ run_cmd
   let allowed : Array Lean.Name := #[``propext, ``Classical.choice, ``Quot.sound]
   let extra := deps.filter fun ax => !allowed.contains ax
   unless extra.isEmpty do
-    throwError "Theorem 1.1 uses unapproved axioms: {extra}"
+    throwError "Theorem 1.3 uses unapproved axioms: {extra}"
 
 #print axioms SphericalRiesz.theorem_1_1
 
